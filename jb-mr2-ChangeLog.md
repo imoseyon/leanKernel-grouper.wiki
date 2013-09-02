@@ -1,4 +1,10 @@
-[download](http://imoseyon.host4droid.com/grouper/) ([mirror](http://goo.im/devs/imoseyon/grouper))  
+[download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
+
+**leanKernel v2.1**  (9/1/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/17828beee201cf7137d5b476638c7c2334120c90">view commit &bull;</a> defconfig: enable COMPACTION and KSM  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.08  
+view commit &bull; Updated memory management (compaction, ksm, etc.) from mainstream Linux  
+view commit &bull; Updated wifi driver from latest android repo
 
 **leanKernel v2.0**  (8/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/0a70434c6bbe85c5ce8a4b0ab1ff1f9d59457d39">view commit &bull;</a> defconfig: enable SELinux  
