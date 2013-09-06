@@ -1,6 +1,6 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
-**leanKernel v2.2**  (9/5/13)  
+**[leanKernel v2.2](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb43-v2.2.zip)**  (9/5/13)  
 view commit &bull; Updated SLUB (memory allocator) code to latest mainstream Linux  
 view commit &bull; Updated cpuset code to latest mainstream Linux  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/521be3124dadba2a56322629bcc6d9b20243021f">view commit &bull;</a> ramdisk: better supersu (daemonsu) support  
