@@ -1,5 +1,13 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
+**leanKernel v2.2**  (9/5/13)  
+view commit &bull; Updated SLUB (memory allocator) code to latest mainstream Linux  
+view commit &bull; Updated cpuset code to latest mainstream Linux  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/521be3124dadba2a56322629bcc6d9b20243021f">view commit &bull;</a> ramdisk: better supersu (daemonsu) support  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/73df69481fb521e15055ed3673acf8ccbcb2c7e1">view commit &bull;</a> ramdisk: lkflash: change file host location  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/181fe0e7338a77c680e13511e7abbf00684e3462">view commit &bull;</a> arm: smp: remove cpu boot/shutdown dmesg spam  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/385754655b3038bc9cc3ef19894688cedb9871ed">view commit &bull;</a> Revert "Add the debugging message to monitor the CPU auto hotplug process."  
+
 **leanKernel v2.1**  (9/1/13)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/17828beee201cf7137d5b476638c7c2334120c90">view commit &bull;</a> defconfig: enable COMPACTION and KSM  
 view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.08  
