@@ -1,5 +1,12 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
+**[leanKernel v2.3](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb43-v2.3.zip)**  (10/30/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/fa359900862eb562fe6a80c3e18c6bcfd611a8e6">view commit &bull;</a> ramdisk: add the new jar file in ramdisk for CM  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/c6ac8811c3b549588744c6aced9bebde3e89acfc">view commit &bull;</a> ARM: 7670/1: fix the memset fix  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/de1256f469c4cd88d9099da3d1992b23f98657e2">view commit &bull;</a> ARM: 7668/1: fix memset-related crashes caused by recent GCC (4.7.2) optimizations  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/cb0e33e21cb6d404da3f37e72b5d046576f0bb0e">view commit &bull;</a> net: wireless: bcmdhd: Clean scan status if request is empty  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.08  
+
 **[leanKernel v2.2](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb43-v2.2.zip)**  (9/5/13)  
 view commit &bull; Updated SLUB (memory allocator) code to latest mainstream Linux  
 view commit &bull; Updated cpuset code to latest mainstream Linux  
