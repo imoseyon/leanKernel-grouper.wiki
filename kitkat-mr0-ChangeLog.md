@@ -1,6 +1,6 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
-**[leanKernel v3.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb44-v3.0.zip)**  (11/30/13)  
+**[leanKernel v3.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v3.0.zip)**  (11/30/13)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/a24651756b17fa5f292ed5f5e2cca3ed7b4aa682">view commit &bull;</a> ramdisk: deprecate lkflash (for now)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/bb556e98ee34c2ed80d69a94f3b64b065869e777">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/ab96b35707871d6b044ae06ca8065ffe90793a45">view commit &bull;</a> ramdisk: merged in stock 4.4 content  
