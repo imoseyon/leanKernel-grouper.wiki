@@ -1,0 +1,38 @@
+[download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
+
+**[leanKernel v3.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb44-v3.0.zip)**  (11/30/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/a24651756b17fa5f292ed5f5e2cca3ed7b4aa682">view commit &bull;</a> ramdisk: deprecate lkflash (for now)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/bb556e98ee34c2ed80d69a94f3b64b065869e777">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/ab96b35707871d6b044ae06ca8065ffe90793a45">view commit &bull;</a> ramdisk: merged in stock 4.4 content  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/c43cab90e0e99e9964889af6f1b9b83bf7a2847a">view commit &bull;</a> Merge remote-tracking branch 'origin/android-tegra3-grouper-3.1-kitkat-mr0' into lk-jb-mr3  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.11  
+
+**[leanKernel v2.3](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb43-v2.3.zip)**  (10/30/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/fa359900862eb562fe6a80c3e18c6bcfd611a8e6">view commit &bull;</a> ramdisk: add the new jar file in ramdisk for CM  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/c6ac8811c3b549588744c6aced9bebde3e89acfc">view commit &bull;</a> ARM: 7670/1: fix the memset fix  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/de1256f469c4cd88d9099da3d1992b23f98657e2">view commit &bull;</a> ARM: 7668/1: fix memset-related crashes caused by recent GCC (4.7.2) optimizations  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/cb0e33e21cb6d404da3f37e72b5d046576f0bb0e">view commit &bull;</a> net: wireless: bcmdhd: Clean scan status if request is empty  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.09  
+
+**[leanKernel v2.2](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_jb43-v2.2.zip)**  (9/5/13)  
+view commit &bull; Updated SLUB (memory allocator) code to latest mainstream Linux  
+view commit &bull; Updated cpuset code to latest mainstream Linux  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/521be3124dadba2a56322629bcc6d9b20243021f">view commit &bull;</a> ramdisk: better supersu (daemonsu) support  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/73df69481fb521e15055ed3673acf8ccbcb2c7e1">view commit &bull;</a> ramdisk: lkflash: change file host location  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/181fe0e7338a77c680e13511e7abbf00684e3462">view commit &bull;</a> arm: smp: remove cpu boot/shutdown dmesg spam  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/385754655b3038bc9cc3ef19894688cedb9871ed">view commit &bull;</a> Revert "Add the debugging message to monitor the CPU auto hotplug process."  
+
+**leanKernel v2.1**  (9/1/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/17828beee201cf7137d5b476638c7c2334120c90">view commit &bull;</a> defconfig: enable COMPACTION and KSM  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.08  
+view commit &bull; Updated memory management (compaction, ksm, etc.) from mainstream Linux  
+view commit &bull; Updated wifi driver from latest android repo
+
+**leanKernel v2.0**  (8/1/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/0a70434c6bbe85c5ce8a4b0ab1ff1f9d59457d39">view commit &bull;</a> defconfig: enable SELinux  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/3fd93ddfbb1e7cdd6e020fedd895b983f7e815da">view commit &bull;</a> lk.ramdisk: merging in cm-10.2 ramdisk safely  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/4bf2aee7c2b76572c085923f636261ba4abdcc03">view commit &bull;</a> ramdisk: merged stock 3.4 ramdisk plus tweaks  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/c78b641694f55ec35c8227cb53e8ee6b5fd70e7f">view commit &bull;</a> Merge remote-tracking branch 'remotes/origin/android-tegra3-grouper-3.1-jb-mr2' into lk-jb-mr2  
+view commit &bull; Upgraded toolchain to Linaro gcc 4.8 2013.07
+
+[pre-2.0 changelog](http://revision.io/embeds/leanKernel-grouper)
