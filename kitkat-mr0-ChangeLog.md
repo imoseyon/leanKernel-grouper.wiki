@@ -1,5 +1,17 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
+**[leanKernel v3.1](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v3.1.zip)**  (12/20/13)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/b6ddf5ec5aee11d2c40ca555a09b8e38aa9cbc86">view commit &bull;</a> ramdisk: set selinux to permissive  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/b8fa719c6a626af28e61fab69d1d3cfeec38b25a">view commit &bull;</a> ramdisk: merged latest cm-11.0  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/0ccfd1f11c598501d444a03cabbf8d1e45035cb2">view commit &bull;</a> mm, vmalloc: remove useless variable in vmap_block  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/e507b2c390d7cb1165269c077015f357a54d6679">view commit &bull;</a> mm, vmalloc: use well-defined find_last_bit() func  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/9946f89754a11d02b344ed26b6461a38ecf0f7f8">view commit &bull;</a> readahead: make context readahead more conservative  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/eed104852f77af01e1917aa913f61c6f730874c7">view commit &bull;</a> writeback: fix race that cause writeback hung  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/40c367aed31b61a6fbea70beb4fa2670dabde2fb">view commit &bull;</a> writeback: fix occasional slow sync(1)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/4936790ff0ea920bffe9c700b1941c990cde246c">view commit &bull;</a> writeback: remove unused bdi_pending_list  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/8678702ac822796e4409d077a8acbe1bf81fe702">view commit &bull;</a> bdi: allow block devices to say that they require stable page writes  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/319334dc2ba905c86c7b22927e22598051865ccd">view commit &bull;</a> writeback: put unused inodes to LRU after writeback completion  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/e8526d363b3dcfe6f0e85f425905453e9c270123">view commit &bull;</a> Merge remote-tracking branch 'origin/android-tegra3-grouper-3.1-kitkat-mr1' into lk-kitkat-mr0  
 **[leanKernel v3.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v3.0.zip)**  (11/30/13)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/a24651756b17fa5f292ed5f5e2cca3ed7b4aa682">view commit &bull;</a> ramdisk: deprecate lkflash (for now)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/bb556e98ee34c2ed80d69a94f3b64b065869e777">view commit &bull;</a> drivers/staging: reduce buffer size to save kernel memory size  
