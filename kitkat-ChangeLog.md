@@ -1,6 +1,6 @@
 [download](http://androtransfer.com/?developer=imoseyon&folder=grouper) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
-**[leanKernel v4.1](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v4.1.zip)**  (6/25/14)    
+**[leanKernel v4.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v4.0.zip)**  (6/25/14)    
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/4230c5f0f98ae71606a12de0654bba43c0ffa725">view commit &bull;</a> Merge remote-tracking branch 'origin/android-tegra3-grouper-3.1-kitkat-mr2' into lk-kitkat-mr0  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/5f423fb9d3c6605fd1371a0d6305e47a2b9ba18a">view commit &bull;</a> writeback: Fix periodic writeback after fs mount  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/c9d3e674dc32216a9ecae71c4cd3de3dde50b295">view commit &bull;</a> n_tty: Fix n_tty_write crash when echoing in raw mode  
