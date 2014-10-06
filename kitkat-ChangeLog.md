@@ -1,5 +1,10 @@
 [download](http://1drv.ms/1pYsqGb) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
+**leanKernel v4.1** (10/6/14)  
+view commit &bull; Changed toolchain to Christopher83 Linaro cortex-a9  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/55ba4543e3057ce61a57d8ded273a31991a3a553">view commit &bull;</a> ramdisk: replace random/urandom with erandom (from frandom)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/05d98648f2fd6fc878079012af775282e5fa91b1">view commit &bull;</a> char: frandom: initial commit v1.1  
+
 **[leanKernel v4.0](http://androtransfer.com/get.php?p=imoseyon/grouper/lk_grouper_kitkat-v4.0.zip)**  (6/25/14)  
 view commit &bull; Upgraded toolchain to Linaro gcc 4.9 2014.05    
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/4230c5f0f98ae71606a12de0654bba43c0ffa725">view commit &bull;</a> Merge remote-tracking branch 'origin/android-tegra3-grouper-3.1-kitkat-mr2' into lk-kitkat-mr0  
