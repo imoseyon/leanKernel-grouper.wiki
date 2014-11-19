@@ -1,4 +1,4 @@
-[download](http://1drv.ms/1pYsqGb) ([mirror](tbd))  
+[download](http://1drv.ms/1pYsqGb) 
 
 **leanKernel v5.0.3** (11/18/14)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/0e55f320cae431e77c6abdee8606cd2e107a7b41">view commit &bull;</a> ramdisk: updated sepolicy for custom ROM compatibility  
