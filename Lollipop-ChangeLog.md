@@ -1,5 +1,8 @@
 [download](http://1drv.ms/1pYsqGb) ([mirror](http://goo.im/devs/imoseyon/grouper))  
 
+**leanKernel v5.0.3** (11/18/14)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/0e55f320cae431e77c6abdee8606cd2e107a7b41">view commit &bull;</a> ramdisk: updated sepolicy for custom ROM compatibility  
+
 **leanKernel v5.0** (11/17/14)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/30e5108448ebb40b2799d780fb0b76207b669bcd">view commit &bull;</a> ramdisk: support both f2fs and ext4 (cache and data only)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/a7d654b9dd4631c74bf3ad25ef10baf822451c2f">view commit &bull;</a> mmc: core: Expose use_spi_crc module parameter in sysfs  
