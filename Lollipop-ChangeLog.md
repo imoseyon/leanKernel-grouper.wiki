@@ -1,5 +1,10 @@
 [download](http://1drv.ms/1pYsqGb) 
 
+**leanKernel v5.1** (11/20/14)  
+&bull;</a> f2fs: tons of updates for performance, reliability, etc.  
+&bull;</a> Update toolchain to Linaro GCC 2014.10  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/be05fd46275ba6935e47c95495ae5a144dfddd9d">view commit &bull;</a> ramdisk: enable init.d support and disable MMC CRC for better MMC performance  
+
 **leanKernel v5.0.3** (11/18/14)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/0e55f320cae431e77c6abdee8606cd2e107a7b41">view commit &bull;</a> ramdisk: updated sepolicy for custom ROM compatibility  
 
