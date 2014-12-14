@@ -1,5 +1,12 @@
 [download](http://1drv.ms/1pYsqGb) 
 
+**leanKernel v5.2** (12/14/14)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/e87603ddea56ec23de5d36e9fb75f4289752c9b3">view commit &bull;</a> random: use erandom for binfmt_elf and random32, save entropy  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/06f91d555a11e3e9d2615e72e659fdf590ff5b3a">view commit &bull;</a> ramdisk: random: set proper permissions for e/frandom  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/638e6df8ec7de10f528c2438527eed872d4814da">view commit &bull;</a> ramdisk: support f2fs for /system, restore original fstab for bootloader  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/5dfe4b47751dca839b9b7d02c1ed5376861abf37">view commit &bull;</a> panel: change dithering mode  
+view commit &bull;</a> Update toolchain to Linaro GCC 2014.11 (gcc 4.9.3)  
+
 **leanKernel v5.1** (11/20/14)  
 view commit &bull;</a> f2fs: tons of updates for performance, reliability, etc.  
 view commit &bull;</a> Update toolchain to Linaro GCC 2014.10  
