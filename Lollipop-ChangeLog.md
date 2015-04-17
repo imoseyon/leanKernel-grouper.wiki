@@ -1,5 +1,9 @@
 [download](http://1drv.ms/1pYsqGb) 
 
+**leanKernel v5.3** (4/17/14)  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/a294c06caf09fe729f882e70a4f21f6c3b623edc">view commit &bull;</a> ramdisk: updates from lmy47d  
+<a href="http://github.com/imoseyon/leanKernel-grouper/commit/1463631934a4dbb7a1158536ca206af366c4bf37">view commit &bull;</a> Merge remote-tracking branch 'origin/android-tegra3-grouper-3.1-lollipop-mr1' into lk-lollipop  
+
 **leanKernel v5.2** (12/14/14)  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/e87603ddea56ec23de5d36e9fb75f4289752c9b3">view commit &bull;</a> random: use erandom for binfmt_elf and random32, save entropy  
 <a href="http://github.com/imoseyon/leanKernel-grouper/commit/06f91d555a11e3e9d2615e72e659fdf590ff5b3a">view commit &bull;</a> ramdisk: random: set proper permissions for e/frandom  
